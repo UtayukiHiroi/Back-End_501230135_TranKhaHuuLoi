@@ -1,0 +1,9 @@
+@echo off
+echo Starting Backend Server...
+echo.
+echo Installing dependencies...
+npm install
+echo.
+echo Starting server on port 3200...
+node server.js
+pause 

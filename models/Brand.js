@@ -1,0 +1,11 @@
+const mongoose = require('mongoose');
+
+const brandSchema = new mongoose.Schema({
+  name: { type: String, required: true, unique: true }, // Tên thương hiệu
+  logo: { type: String }, // Đường dẫn logo
+  description: { type: String }, // Mô tả thương hiệu
+  isActive: { type: Boolean, default: true },
+  createdAt: { type: Date, default: Date.now }
+});
+
+module.exports = mongoose.model('Brand', brandSchema); 

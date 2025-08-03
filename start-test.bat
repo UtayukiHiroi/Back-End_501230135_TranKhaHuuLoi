@@ -1,0 +1,9 @@
+@echo off
+echo Starting Test Server...
+echo.
+echo Installing basic dependencies...
+npm install express cors
+echo.
+echo Starting test server on port 3200...
+node test-server.js
+pause 
